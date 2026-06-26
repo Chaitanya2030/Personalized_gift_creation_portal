@@ -1,0 +1,247 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IDEALAKE | AI Personalized Gifts</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-high": "#e1e8fd",
+                        "secondary-container": "#fed65b",
+                        "tertiary-container": "#1b1c1a",
+                        "on-tertiary-container": "#848481",
+                        "primary-container": "#131b2e",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#141b2b",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#735c00",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-background": "#141b2b",
+                        "outline": "#76777d",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#7c839b",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#241a00",
+                        "primary-fixed": "#dae2fd",
+                        "tertiary-fixed": "#e4e2de",
+                        "surface-container": "#e9edff",
+                        "background": "#f9f9ff",
+                        "on-primary-fixed": "#131b2e",
+                        "inverse-surface": "#293040",
+                        "primary": "#000000",
+                        "surface-bright": "#f9f9ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "secondary-fixed-dim": "#e9c349",
+                        "inverse-primary": "#bec6e0",
+                        "surface-tint": "#565e74",
+                        "surface-dim": "#d3daef",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "surface": "#f9f9ff",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-secondary-container": "#745c00",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffe088",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-variant": "#dce2f7",
+                        "on-surface-variant": "#45464d",
+                        "surface-container-highest": "#dce2f7",
+                        "on-tertiary-fixed": "#1b1c1a"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        unit: "8px",
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "12px",
+                        "gutter": "24px"
+                    },
+                    fontFamily: {
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Playfair Display"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    fontSize: {
+                        "headline-sm": ["24px", { lineHeight: "1.4", fontWeight: "600" }],
+                        "display-lg-mobile": ["40px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "700" }],
+                        "label-sm": ["12px", { lineHeight: "1", fontWeight: "500" }],
+                        "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "600" }],
+                        "label-md": ["14px", { lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glass-overlay {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+        .btn-primary {
+            @apply bg-[#0F172A] text-white rounded-lg px-6 py-3 font-label-md text-label-md transition-colors duration-300 ease-in-out hover:bg-[#D4AF37] active:scale-95;
+        }
+        .btn-secondary {
+            @apply bg-transparent border border-[#0F172A] text-[#0F172A] rounded-lg px-6 py-3 font-label-md text-label-md transition-all duration-300 ease-in-out hover:bg-[#0F172A] hover:text-white active:scale-95;
+        }
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-[#F8F6F2] text-on-surface font-body-md text-body-md antialiased overflow-x-hidden selection:bg-secondary-container selection:text-secondary">
+<!-- Navigation Bar -->
+<header class="bg-white/70 dark:bg-tertiary/70 backdrop-blur-xl fixed top-0 w-full z-50 bg-white/70 dark:bg-tertiary/70 backdrop-blur-md border-b border-black/5 shadow-[0_10px_30px_rgba(15,23,42,0.08)]">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+<a class="font-display-lg text-display-lg-mobile lg:text-headline-md tracking-tighter text-primary dark:text-primary-fixed" href="#">IDEALAKE</a>
+<nav class="hidden md:flex space-x-8">
+<a class="text-secondary dark:text-secondary-fixed-dim border-b border-secondary font-body-md text-body-md uppercase tracking-wider hover:opacity-80 transition-all duration-300 cubic-bezier(0.4,0,0.2,1) active:scale-95 transition-transform" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md uppercase tracking-wider hover:opacity-80 transition-all duration-300 cubic-bezier(0.4,0,0.2,1) active:scale-95 transition-transform" href="#products">Products</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md uppercase tracking-wider hover:opacity-80 transition-all duration-300 cubic-bezier(0.4,0,0.2,1) active:scale-95 transition-transform" href="#how-it-works">How It Works</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed font-body-md text-body-md uppercase tracking-wider hover:opacity-80 transition-all duration-300 cubic-bezier(0.4,0,0.2,1) active:scale-95 transition-transform" href="#gallery">Inspiration Gallery</a>
+</nav>
+<div class="flex items-center space-x-6">
+<a class="hidden lg:block text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" href="#">Sign In</a>
+<button onclick="window.location.href='studio.html'" class="hidden lg:block bg-[#D4AF37] text-white px-6 py-2.5 rounded-lg font-label-md text-label-md hover:bg-[#b8952b] transition-colors active:scale-95">Start Creating</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="pt-32 pb-24 md:pt-48 md:pb-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="fade-in-up z-10">
+<span class="inline-block py-1 px-3 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm mb-6 border border-secondary/20">AI Personalized Design Studio</span>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg text-primary mb-6">Turn Memories Into Personalized Gifts</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">Describe someone special and let AI create beautiful artwork ready for printing. Elevate your gifting with bespoke designs tailored to their unique story.</p>
+<div class="flex flex-col sm:flex-row gap-4 mb-12">
+<button onclick="window.location.href='studio.html'" class="btn-primary">Create Your Gift</button>
+<button class="btn-secondary">Explore Designs</button>
+</div>
+<div class="flex flex-wrap gap-6 items-center text-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">public</span>
+<span>Worldwide Delivery</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">auto_awesome</span>
+<span>AI Personalized Designs</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">workspace_premium</span>
+<span>Premium Print Quality</span>
+</div>
+</div>
+</div>
+<div class="relative fade-in-up delay-200">
+<div class="absolute inset-0 bg-gradient-to-tr from-secondary/10 to-transparent rounded-[2rem] transform translate-x-4 translate-y-4 -z-10"></div>
+<img class="w-full h-auto rounded-[2rem] shadow-[0_20px_40px_rgba(15,23,42,0.1)] object-cover float-anim" data-alt="A luxurious setup featuring a pristine white mug with elegant gold and navy blue botanical illustrations, placed next to a gold-framed custom watercolor family portrait. A soft cream-colored t-shirt with personalized embroidery rests nearby, accompanied by natural dried floral elements and gold and navy ribbons on a white marble surface. The lighting is bright and sophisticated, conveying a high-end, premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoXmE8K80E_Okqp9jBpAmDeQNI3Jn3yVSEMzbz230KiQ95iFHX7NUW7VUWYbV7pIDulduxO1vbst4-5Ih65kuNC3i79lCnDsG-qpODZX0uRA497osILnL_Z2qmy-ss2t2xx6EsfG--5vM9BgUO1eGOu2dB6e3pyeLrI48Qh4o3FWIOUp0ObnTwGRaujtn5grcUKzCUYMGCHdOiZ1CEthrdsfyn5eLnQ2f_h17jEP-bQYFc9B6NTqNG236RL82RhDKLOKEie0L_EB0L"/>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-tertiary w-full py-16 px-8 lg:px-16 border-t border-outline-variant dark:border-on-tertiary-container/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<a class="font-display-lg text-headline-md text-primary dark:text-primary-fixed block mb-6" href="#">IDEALAKE</a>
+<p class="text-on-surface-variant text-sm mb-6 max-w-xs">Elevating the art of gifting through bespoke AI-generated designs and premium craftsmanship.</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-6">Products</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Personalized Jewelry</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Home Decor</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Corporate Gifts</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Our Story</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Artisan Partners</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-6">Support</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Shipping</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Returns</a></li>
+<li><a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary font-body-md text-body-md hover:translate-x-1 transition-transform duration-300 focus-within:ring-1 ring-secondary block" href="#">Gift Registry</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center text-sm text-on-surface-variant">
+<p>© 2024 Idealake AI Personalization. All Rights Reserved.</p>
+<div class="flex space-x-4 mt-4 md:mt-0">
+<a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-secondary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll animation observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in-up').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body></html>
